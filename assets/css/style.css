@@ -27,6 +27,23 @@ a {
     --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
 }
 
+#sakuraCanvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.paper-texture {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.4;
+    mix-blend-mode: multiply;
+    background-image: url("../images/paper.jpg");
+}
+
 body {
     font-family: "Poppins", sans-serif;
     background: var(--bg-color);
@@ -291,6 +308,19 @@ p {
     border-radius: 50%;
     z-index: 1;
     box-shadow: var(--box-shadow);
+    animation: sunPulse 6s ease-in-out infinite;
+}
+
+@keyframes sunPulse {
+    0%,
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 40px rgba(255, 0, 60, 0.4);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 70px rgba(255, 0, 60, 0.6);
+    }
 }
 
 .hero-img {
@@ -360,4 +390,43 @@ p {
     pointer-events: none;
     z-index: -1;
     filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+.floating-menu .icon,
+.side-floating .icon {
+    animation: floatIcon 4s ease-in-out infinite;
+}
+
+.floating-menu .icon:nth-child(2) {
+    animation-delay: 0.6s;
+}
+.floating-menu .icon:nth-child(3) {
+    animation-delay: 1.2s;
+}
+.floating-menu .icon:nth-child(4) {
+    animation-delay: 1.8s;
+}
+
+@keyframes floatIcon {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+h1 {
+    animation: textGlow 5s ease-in-out infinite;
+}
+
+@keyframes textGlow {
+    0%,
+    100% {
+        filter: drop-shadow(0 0 0 transparent);
+    }
+    50% {
+        filter: drop-shadow(0 6px 18px rgba(239, 90, 40, 0.3));
+    }
 }

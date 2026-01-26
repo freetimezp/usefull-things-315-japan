@@ -1,0 +1,12 @@
+    --bg-color: #fef7f7;
+    --black-color: #000001;
+    --white-color: #ffffff;
+    --orange-color: #ef5a28;
+    --light-pink: #fbe7e7;
+    --dark-pink: #ebbcbd;
+    --red-color: #cc1321;
+    --gray-color: #b4b4b4;
+    --red-circle: radial-gradient(circle, #ff003c, #900020);
+    --heading-color: linear-gradient(135deg, #371f4e, #b52945, #ef5a28);
+    --max-width: 1200px;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
